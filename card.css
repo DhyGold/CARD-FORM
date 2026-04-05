@@ -1,0 +1,202 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+
+.left {
+  width: 40%;
+  background: url('bg-main-desktop.png') no-repeat center/cover;
+  position: relative;
+}
+
+
+.card {
+  position: absolute;
+  width: 400px;
+}
+
+.card img {
+  width: 100%;
+}
+
+.front {
+  top: 120px;
+  left: 120px;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  padding: 25px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+#card-number {
+  font-size: 22px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+
+.back {
+  top: 350px;
+  left: 200px;
+}
+
+#card-cvc {
+  position: absolute;
+  top: 110px;
+  right: 50px;
+  color: white;
+}
+
+
+.right {
+  width: 60%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+form {
+  width: 350px;
+}
+
+
+label {
+  font-size: 12px;
+  margin-top: 15px;
+  display: block;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-top: 5px;
+}
+
+input:focus {
+  border: 1px solid purple;
+  outline: none;
+}
+
+
+small {
+  color: red;
+  font-size: 12px;
+}
+
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.exp {
+  display: flex;
+  gap: 8px;
+}
+
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background: #21092f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+.complete {
+  text-align: center;
+}
+
+.complete img {
+  width: 60px;
+  margin-bottom: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+
+@media (max-width: 680px) {
+
+  .container {
+    flex-direction: column;
+  }
+
+  .left {
+    width: 100%;
+    height: 260px;
+    background: url('bg-main-mobile.png') no-repeat center/cover;
+    position: relative;
+  }
+
+  .right {
+    width: 100%;
+    padding: 20px;
+  }
+
+
+  .front,
+  .back {
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+  }
+
+ 
+  .front {
+    top: 120px !important;
+    width: 260px;
+    z-index: 2;
+  }
+
+
+  .back {
+    top: 40px !important;
+    width: 260px;
+    z-index: 1;
+  }
+
+  #card-cvc {
+    top: 75px;
+    right: 30px;
+    font-size: 11px;
+  }
+
+  #card-number {
+    font-size: 15px;
+  }
+
+  .bottom {
+    font-size: 10px;
+  }
+}

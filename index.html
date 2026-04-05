@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Card Form</title>
+  <link rel="stylesheet" href="card.css">
+</head>
+<body>
+
+<div class="container">
+
+
+  <div class="left">
+    <div class="card front">
+      <img src="bg-card-front.png">
+      <div class="overlay">
+        <p id="card-number">0000 0000 0000 0000</p>
+        <div class="bottom">
+          <span id="card-name"></span>
+          <span id="card-exp">00/00</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card back">
+      <img src="bg-card-back.png">
+      <span id="card-cvc">000</span>
+    </div>
+  </div>
+
+  
+  <div class="right">
+
+   
+    <form id="form">
+
+      <label>Cardholder Name</label>
+      <input id="name">
+      <small id="name-error"></small>
+
+      <label>Card Number</label>
+      <input id="number">
+      <small id="number-error"></small>
+
+      <div class="row">
+
+        <div>
+          <label>Exp. Date (MM/YY)</label>
+          <div class="exp">
+            <input id="month" placeholder="MM">
+            <input id="year" placeholder="YY">
+          </div>
+          <small id="date-error"></small>
+        </div>
+
+        <div>
+          <label>CVC</label>
+          <input id="cvc">
+          <small id="cvc-error"></small>
+        </div>
+
+      </div>
+
+      <button type="submit">Confirm</button>
+    </form>
+
+    
+    <div class="complete hidden" id="complete">
+      <img src="icon-complete.svg">
+      <h2>THANK YOU!</h2>
+      <p>We've added your card details</p>
+      <button id="continue">Continue</button>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="card.js"></script>
+</body>
+</html>
